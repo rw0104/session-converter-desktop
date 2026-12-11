@@ -19,11 +19,11 @@
       id: "sub2api",
       label: "sub2api",
       branch: "main",
-      shortSha: "741c287a",
-      fullSha: "741c287a78c0d70dbfeaed0c7d2ee7a84f962495",
-      date: "2026-12-10",
+      shortSha: "b87e2672",
+      fullSha: "b87e267281b2be14ae63535719a7eae2e24a28b1",
+      date: "2026-12-11",
       repoUrl: "https://github.com/Wei-Shaw/sub2api",
-      commitUrl: "https://github.com/Wei-Shaw/sub2api/commit/741c287a78c0d70dbfeaed0c7d2ee7a84f962495",
+      commitUrl: "https://github.com/Wei-Shaw/sub2api/commit/b87e267281b2be14ae63535719a7eae2e24a28b1",
     }),
   ]);
   // END GENERATED UPSTREAM PINS
